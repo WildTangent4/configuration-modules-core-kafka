@@ -79,6 +79,9 @@ type kafka_server_properties = {
     "log.retention.hours" ? long(0..)
     "log.retention.minutes" ? long(0..)
     "log.retention.ms" ? long(0..)
+    "topic.log.retention.hours" ? string[]
+    "topic.log.retention.minutes" ? string[]
+    "topic.log.retention.ms" ? string[]
     "log.roll.hours" ? long(1..)
     "log.roll.jitter.hours" ? long(0..)
     "log.roll.jitter.ms" ? long(0..)
